@@ -1,0 +1,51 @@
+{
+  "name": "Hobby",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "cover_photo": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Want to Try",
+        "Just Started",
+        "Active",
+        "On Pause",
+        "Former Hobby"
+      ],
+      "default": "Want to Try"
+    },
+    "date_tried": {
+      "type": "string",
+      "format": "date"
+    },
+    "why_tried": {
+      "type": "string"
+    },
+    "startup_cost": {
+      "type": "number"
+    },
+    "ongoing_spending": {
+      "type": "number"
+    },
+    "difficulty_rating": {
+      "type": "number"
+    },
+    "fun_rating": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "verdict": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

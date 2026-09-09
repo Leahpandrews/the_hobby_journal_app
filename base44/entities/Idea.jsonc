@@ -1,0 +1,59 @@
+{
+  "name": "Idea",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "hobby_id": {
+      "type": "string"
+    },
+    "inspiration_image": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "date_saved": {
+      "type": "string",
+      "format": "date"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "default": "Medium"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Someday",
+        "Considering",
+        "Ready to Plan",
+        "Converted to Project"
+      ],
+      "default": "Someday"
+    },
+    "converted_project_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title"
+  ]
+}

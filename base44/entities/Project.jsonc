@@ -1,0 +1,177 @@
+{
+  "name": "Project",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "cover_image": {
+      "type": "string"
+    },
+    "hobby_id": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "inspiration_images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "inspiration_links": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "target_finish_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "actual_finish_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Idea",
+        "Planning",
+        "Supplies Needed",
+        "Ready to Start",
+        "In Progress",
+        "Paused",
+        "Completed",
+        "Abandoned"
+      ],
+      "default": "Idea"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "default": "Medium"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "private_notes": {
+      "type": "string"
+    },
+    "materials_owned": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "materials_to_buy": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "estimated_cost": {
+      "type": "number"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "done": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "actual_cost": {
+      "type": "number"
+    },
+    "final_photos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "what_went_wrong": {
+      "type": "string"
+    },
+    "what_changed": {
+      "type": "string"
+    },
+    "what_worked_well": {
+      "type": "string"
+    },
+    "what_learned": {
+      "type": "string"
+    },
+    "would_make_again": {
+      "type": "string"
+    },
+    "overall_rating": {
+      "type": "number"
+    },
+    "final_verdict": {
+      "type": "string",
+      "enum": [
+        "New obsession",
+        "Would absolutely make again",
+        "Glad I tried it",
+        "Learned a lot",
+        "Not for me",
+        "We do not speak of this project"
+      ]
+    },
+    "progress_logs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "note": {
+            "type": "string"
+          },
+          "photos": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "time_spent": {
+            "type": "number"
+          },
+          "expense": {
+            "type": "number"
+          },
+          "step_completed": {
+            "type": "string"
+          },
+          "mood_rating": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

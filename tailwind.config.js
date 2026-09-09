@@ -60,12 +60,23 @@ module.exports = {
   				'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
   				border: 'hsl(var(--sidebar-border))',
   				ring: 'hsl(var(--sidebar-ring))'
+  			},
+  			journal: {
+  				sage: 'hsl(var(--journal-sage))',
+  				herb: 'hsl(var(--journal-herb))',
+  				blush: 'hsl(var(--journal-blush))',
+  				blue: 'hsl(var(--journal-blue))',
+  				ochre: 'hsl(var(--journal-ochre))',
+  				terracotta: 'hsl(var(--journal-terracotta))',
+  				cream: 'hsl(var(--journal-cream))',
+  				charcoal: 'hsl(var(--journal-charcoal))'
   			}
   		},
   		fontFamily: {
   			heading: ['var(--font-heading)'],
   			body: ['var(--font-body)'],
   			display: ['var(--font-display)'],
+  			hand: ['var(--font-hand)'],
   			mono: ['var(--font-mono)']
   		},
   		keyframes: {

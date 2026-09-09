@@ -1,0 +1,27 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "user"
+      ],
+      "default": "user"
+    },
+    "creative_mode": {
+      "type": "string",
+      "enum": [
+        "personal",
+        "business",
+        "both"
+      ],
+      "default": "personal"
+    },
+    "onboarding_completed": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}
