@@ -1,0 +1,97 @@
+{
+  "name": "Supply",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Tools",
+        "Paint & Art Supplies",
+        "Fabric & Yarn",
+        "Paper & Craft Supplies",
+        "Patterns & Books",
+        "Miscellaneous"
+      ],
+      "enumColors": [
+        "green",
+        "pink",
+        "blue",
+        "yellow",
+        "purple",
+        "gray"
+      ],
+      "default": "Miscellaneous"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Have It",
+        "Need to Buy"
+      ],
+      "enumColors": [
+        "green",
+        "yellow"
+      ],
+      "default": "Have It"
+    },
+    "quantity": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "hobby_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "created_by_id": "{{user.id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

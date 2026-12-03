@@ -19,6 +19,7 @@ import Notepad from './pages/Notepad';
 import Projects from './pages/Projects';
 import ProjectDetail from './pages/ProjectDetail';
 import Hobbies from './pages/Hobbies';
+import Supplies from './pages/Supplies';
 import Settings from './pages/Settings';
 import ComingSoon from './pages/ComingSoon';
 // Add page imports here
@@ -63,7 +64,7 @@ const AuthenticatedApp = () => {
           <Route path="/projects" element={<Projects />} />
           <Route path="/projects/:id" element={<ProjectDetail />} />
           <Route path="/hobbies" element={<Hobbies />} />
-          <Route path="/supplies" element={<ComingSoon title="Supplies" />} />
+          <Route path="/supplies" element={<Supplies />} />
           <Route path="/inspiration" element={<ComingSoon title="Inspiration & Resources" />} />
           <Route path="/skills" element={<ComingSoon title="Skills Tracker" />} />
           <Route path="/calendar" element={<ComingSoon title="Calendar" />} />
