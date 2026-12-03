@@ -110,4 +110,24 @@
   .paper-card {
     @apply bg-card border border-border/70 rounded-2xl shadow-[0_2px_14px_rgba(90,70,40,0.07)];
   }
+  .paper-lined {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 31px,
+      hsl(var(--journal-charcoal) / 0.14) 31px,
+      hsl(var(--journal-charcoal) / 0.14) 32px
+    );
+    background-position: 0 20px;
+  }
+  .paper-dotted {
+    background-image: radial-gradient(circle, hsl(var(--journal-charcoal) / 0.22) 1.1px, transparent 1.2px);
+    background-size: 24px 24px;
+  }
+  .paper-grid {
+    background-image:
+      linear-gradient(to right, hsl(var(--journal-charcoal) / 0.09) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--journal-charcoal) / 0.09) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
 }

@@ -1,9 +1,10 @@
-import { Home, Lightbulb, FolderHeart, Palette, Package, Sparkles, GraduationCap, CalendarDays, BookHeart, Store, Settings } from "lucide-react";
+import { Home, Lightbulb, NotebookPen, FolderHeart, Palette, Package, Sparkles, GraduationCap, CalendarDays, BookHeart, Store, Settings } from "lucide-react";
 
 export function getNavItems(mode) {
   const base = [
     { to: "/", label: "Home", icon: Home },
     { to: "/ideas", label: "Ideas", icon: Lightbulb },
+    { to: "/notepad", label: "Notepad", icon: NotebookPen },
     { to: "/projects", label: "Projects", icon: FolderHeart },
     { to: "/hobbies", label: "Hobbies", icon: Palette },
     { to: "/supplies", label: "Supplies", icon: Package },

@@ -15,6 +15,7 @@ import AppLayout from '@/components/layout/AppLayout';
 import Onboarding from './pages/Onboarding';
 import Home from './pages/Home';
 import Ideas from './pages/Ideas';
+import Notepad from './pages/Notepad';
 import Projects from './pages/Projects';
 import ProjectDetail from './pages/ProjectDetail';
 import Hobbies from './pages/Hobbies';
@@ -58,6 +59,7 @@ const AuthenticatedApp = () => {
         <Route element={<AppLayout />}>
           <Route path="/" element={<Home />} />
           <Route path="/ideas" element={<Ideas />} />
+          <Route path="/notepad" element={<Notepad />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/projects/:id" element={<ProjectDetail />} />
           <Route path="/hobbies" element={<Hobbies />} />
